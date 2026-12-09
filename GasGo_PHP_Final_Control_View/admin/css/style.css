@@ -1,0 +1,125 @@
+
+* { 
+    box-sizing: border-box; 
+}
+body { 
+    margin: 0; 
+    padding: 24x 14px; 
+    font-family: Arial, sans-serif; 
+    line-height: 1.6;
+    color: #161717;
+    background: #e0e0e1; 
+    font-size: 18px;
+    }
+body > h1,
+ body > h2,
+  body > p,
+   body > form, 
+   body > table {
+
+     max-width: 1000px; 
+     margin-left: auto;
+      margin-right:auto;
+    font-size: 28px; }
+      
+
+body > h1 {
+    text-align: center;
+     background: #23395d; 
+     color: white; 
+     padding: 18px; 
+     border-left: 6px solid #e34146; 
+     border-radius: 5px; 
+    }
+
+body > h2 {
+     color: #23395d;
+     }
+
+form {
+     background: white; 
+     padding: 50px;
+      border: 1px solid #d5d9e2; 
+      border-radius: 8px; 
+      box-shadow: 0 3px 8px #2a6fdf14;
+    
+      
+     }
+
+fieldset { 
+    border: 5px solid #c8ced9; 
+    border-radius: 60px; 
+    padding: 16px;
+ }
+legend, label { 
+    color: #23395d; 
+    font-weight: bold; }
+
+input, select, textarea { 
+    width: 100%; 
+    max-width: 100%; 
+    padding: 9px; 
+    margin-top: 5px; 
+    border: 5px solid #1e1f1f; 
+    border-radius: 14px; 
+    font: inherit;
+ }
+input[type=submit], 
+input[type=reset], 
+button { 
+    width: auto; 
+    background: #23395d;
+    color: white; 
+    border: 10;
+    padding: 10px 16px;
+    margin: 15px 14px 5px 0;
+    border-radius: 14px; 
+    cursor: pointer; 
+    transition: background-color .5s;
+    display: block;
+    margin: 20px auto;
+ }
+input[type=submit]:hover, 
+input[type=reset]:hover, 
+button:hover {
+     background: #584e89;
+     }
+a { 
+    color: #101010; margin-right: 8px;
+ }
+a:hover { 
+    color: #3b3dae; 
+}
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background: white; 
+    overflow: auto;
+ }
+th, td { 
+    padding: 10px; 
+    border: 1px solid #c8ced9; 
+    text-align: left;
+ }
+th {
+     background: #23395d; 
+     color: white; }
+
+.page-note { 
+    padding: 10px; 
+    border-radius: 5px;
+ }
+#page-title { letter-spacing: 0.3px; }
+
+
+/* JavaScript validation message */
+#message {
+    max-width: 950px;
+    margin: 15px auto;
+    padding: 12px;
+    color: #9b1c1c;
+    background: #fff0f0;
+    border: 1px solid #e2a3a3;
+    border-radius: 5px;
+    font-weight: bold;
+}

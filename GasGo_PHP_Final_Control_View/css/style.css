@@ -1,0 +1,82 @@
+/* GasGo homepage - basic external CSS */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #263238; background: #f2f7f5; }
+body > h1:first-child { margin: 0; padding: 24px 12px 8px; background: #075e54; color: white; }
+body > h2:first-of-type { margin: 0; padding: 10px 16px 20px; background: #075e54; color: white; }
+body > p:first-of-type { margin: 0; padding: 12px 20px 24px; background: #075e54; color: white; }
+body > h2, body > p, body > ul, body > hr { max-width: 950px; margin-left: auto; margin-right: auto; }
+body > h2 { color: #075e54; margin-top: 28px; }
+body > ul { background: white; padding: 18px 42px; border-left: 5px solid #12a594; border-radius: 6px; }
+body > p { padding: 8px 14px; }
+a { display: inline-block; color: #075e54; font-weight: bold; padding: 9px 14px; margin: 4px; border: 1px solid #0b8073; border-radius: 5px; text-decoration: none; transition: background-color 0.3s; }
+a:hover { color: white; background: #075e54; }
+hr { border: 0; border-top: 1px solid #cbd8d4; }
+body > p:last-child { text-align: center; color: #52645f; }
+
+/* Lab Task 02 required concepts used on the homepage */
+.site-nav { display: flex; justify-content: center; gap: 12px; position: sticky; top: 0; z-index: 5; background: #ffffff; padding: 8px; box-shadow: 0 2px 5px #26323820; }
+.site-nav a { margin: 0; }
+.site-nav a.active { background: #075e54; color: white; }
+.home-header { position: relative; overflow: hidden; }
+.home-header h1 { position: relative; z-index: 1; }
+.home-section { max-width: 950px; margin: 18px auto; padding: 10px 16px; }
+#top { scroll-behavior: smooth; }
+.quick-link { position: fixed; right: 14px; bottom: 14px; z-index: 6; background: #075e54; color: white; box-shadow: 0 2px 6px #26323835; }
+@media (max-width: 600px) { .site-nav { flex-wrap: wrap; gap: 5px; } .home-section { padding: 8px; } }
+
+.site-nav a.active { position: relative; }
+.site-nav a.active::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 2px; background: #12a594; }
+
+
+/* Homepage image - basic CSS */
+.hero-image-section { max-width: 950px; margin: 22px auto; padding: 12px; text-align: center; background: white; border: 1px solid #cbd8d4; border-radius: 8px; box-shadow: 0 2px 6px #26323820; }
+.hero-image { display: block; width: 100%; max-width: 850px; height: auto; margin: 0 auto; border-radius: 6px; }
+.image-caption { margin: 8px 0 0; color: #075e54; font-weight: bold; }
+
+/* Homepage hero background image */
+.hero-image-section {
+    max-width: 1100px;
+    min-height: 390px;
+    margin: 28px auto;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 35, 32, 0.58), rgba(0, 35, 32, 0.58)), url("../images/gas-cylinders.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #26323830;
+}
+.hero-content {
+    max-width: 600px;
+    color: white;
+    padding: 22px;
+}
+.hero-content h2 {
+    color: white;
+    font-size: 34px;
+    margin: 0 0 12px;
+}
+.hero-content p {
+    color: white;
+    font-size: 18px;
+}
+.hero-button {
+    background: #12a594;
+    color: white;
+    border: 0;
+}
+.hero-button:hover {
+    background: #064e45;
+}
+@media (max-width: 600px) {
+    .hero-image-section {
+        min-height: 300px;
+        padding: 15px;
+    }
+    .hero-content h2 {
+        font-size: 25px;
+    }
+}

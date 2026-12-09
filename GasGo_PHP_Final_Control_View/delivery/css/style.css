@@ -1,0 +1,171 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height:1,5 ;
+    color: #2634,49;
+    background: #f4f5f8;
+    overflow-x: hidden;
+}
+
+
+h1, h2, h3, p, form, table {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    background: #23395d;
+    color: white;
+    padding: 18px;
+    border-left: 6px solid #e3b341;
+    border-radius: 5px;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #23395d;
+    margin-top: 25px;
+}
+
+
+form {
+    width: 100%;
+    background: white;
+    padding: 22px;
+    border: 1px solid #d5d9e2;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #23395d14;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #c8ced9;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+legend, label {
+    color: #23395d;
+    font-weight: bold;
+}
+
+
+input, select, textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border: 1px solid #b9c2d0;
+    border-radius: 4px;
+    font: inherit;
+}
+
+
+input[type="submit"],
+input[type="reset"],
+button {
+    width: auto;
+    background: #23395d;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px 4px 5px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover {
+    background: #b28722;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #c8ced9;
+    text-align: left;
+}
+
+th {
+    background: #245b5b;
+    color: white;
+}
+
+a {
+    color: #23395d;
+    margin-right: 8px;
+}
+
+a:hover {
+    color: #a87912;
+}
+
+
+section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #23395d14;
+    overflow-x: auto;
+}
+
+
+.page-note {
+    padding: 10px;
+    border-radius: 5px;
+    background: #e8edf5;
+}
+
+
+#page-title {
+    letter-spacing: 0.3px;
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    form, section {
+        padding: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+}
+
+/* JavaScript validation message */
+#message {
+    max-width: 950px;
+    margin: 15px auto;
+    padding: 12px;
+    color: #9b1c1c;
+    background: #fff0f0;
+    border: 1px solid #e2a3a3;
+    border-radius: 5px;
+    font-weight: bold;
+}
